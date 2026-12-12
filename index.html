@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Business Mel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Business Mel</h1>
+        <p>Développe ton commerce et gagne le maximum de points.</p>
+        <section class="jeu">
+            <h2 id="niveau"></h2>
+            <p id="objectif"></p>
+            <progress id="progression" value="0" max="100"></progress>
+            <div class="infos">
+                <p>Argent : <strong id="argent"></strong> F</p>
+                <p>Points : <strong id="points"></strong></p>
+                <p>Stock : <strong id="stock"></strong></p>
+                <p>Clients : <strong id="clients"></strong></p>
+                <p>Jour : <strong id="jour"></strong></p>
+                <p>Record : <strong id="record"></strong></p>
+            </div>
+            <div class="boutons">
+                <button id="vendre"></button>
+                <button id="acheter"></button>
+                <button id="publicite"></button>
+                <button id="suivant">Jour suivant</button>
+            </div>
+            <p id="charges"></p>
+            <p id="message" role="status" aria-live="polite"></p>
+            <button id="recommencer" class="reset">Recommencer</button>
+        </section>
+        <p class="aide">Vends tes produits, renouvelle ton stock et attire des clients. Chaque nouveau jour coûte de l'argent. Plus tu avances, plus les charges augmentent.</p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
