@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+main { max-width: 520px; margin: 20px auto; }
+h1 { font-size: 28px; margin-bottom: 8px; }
+h2 { font-size: 20px; margin-top: 0; }
+p { line-height: 1.5; }
+.jeu { background: white; border: 1px solid #ccc; padding: 18px; }
+progress { width: 100%; accent-color: #39764b; }
+.infos { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; margin: 12px 0; }
+.infos p { margin: 6px 0; }
+.boutons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+button { padding: 12px 8px; min-height: 44px; font: inherit; border: 1px solid #aaa; background: #eee; cursor: pointer; border-radius: 4px; }
+button:first-child { background: #39764b; color: white; border-color: #39764b; }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible { outline: 2px solid #222; outline-offset: 2px; }
+#message { min-height: 48px; padding: 10px; background: #f3f3f3; border-left: 3px solid #39764b; }
+#charges, .aide { font-size: 13px; color: #555; }
+.reset { font-size: 14px; }
+@media (max-width: 350px) { body { padding: 10px; } .jeu { padding: 12px; } .boutons { grid-template-columns: 1fr; } }
